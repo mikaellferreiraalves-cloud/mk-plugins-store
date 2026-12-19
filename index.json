@@ -1,0 +1,89 @@
+{
+  "plugins": [
+    {
+      "id": 1,
+      "name": "BLE Asset Pack",
+      "version": "1.0.0",
+      "author": "Dolphy",
+      "description": {
+        "pt": "Exemplo de modo BLE personalizado e download de arquivos respeitando permissões",
+        "en": "Custom BLE mode and permission-aware asset download example",
+        "ru": "Пример пользовательского режима BLE и загрузки файлов с учётом разрешений"
+      },
+      "file": "plugins/ble_asset_pack.dolphyplugin",
+      "download_url": "",
+      "post_url": "",
+      "sha256": "e812d9172edce270e6bbbd8e2a04a1f29e7939133282b7efd4e43a4d5be107d4",
+      "size_bytes": 2324,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": 2,
+      "name": "BLE Scanner DEX MD3E",
+      "version": "1.0.0",
+      "author": "Dolphy",
+      "description": {
+        "pt": "Escaneador BLE detalhado em Material 3 Expressive, com analisador DEX embutido",
+        "en": "Detailed Material 3 Expressive BLE scanner with an embedded DEX analyzer",
+        "ru": "Подробный BLE-сканер Material 3 Expressive со встроенным DEX-анализатором"
+      },
+      "file": "plugins/ble_scanner_dex_md3e.dolphyplugin",
+      "download_url": "",
+      "post_url": "",
+      "sha256": "fab2cbdf91f6a7aa12f22811f98c9d1c59fb4dbcb99e9bc4074db4adda871996",
+      "size_bytes": 12075,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": 3,
+      "name": "Integration Hooks",
+      "version": "1.0.0",
+      "author": "Dolphy",
+      "description": {
+        "pt": "Exemplo de hooks de tela e de ações",
+        "en": "Screen and action hook example",
+        "ru": "Пример хуков экрана и действий"
+      },
+      "file": "plugins/integration_hooks.dolphyplugin",
+      "download_url": "",
+      "post_url": "",
+      "sha256": "576a42f550a7feab0499ef3fe499a0517d1481388dd73e277ea14cd99c1dcfc8",
+      "size_bytes": 1820,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": 4,
+      "name": "Radio Lab",
+      "version": "1.0.0",
+      "author": "Dolphy",
+      "description": {
+        "pt": "Diagnóstico de Bluetooth e Wi-Fi",
+        "en": "Bluetooth and Wi-Fi diagnostics",
+        "ru": "Диагностика Bluetooth и Wi-Fi"
+      },
+      "file": "plugins/radio_lab.dolphyplugin",
+      "download_url": "",
+      "post_url": "",
+      "sha256": "6b3dac0fc3ed2c91f31185dc774996e9281e32ee9428c2a34ccd590d508d29ae",
+      "size_bytes": 2436,
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": 5,
+      "name": "Wi-Fi Scanner MD3E",
+      "version": "1.0.0",
+      "author": "Dolphy",
+      "description": {
+        "pt": "Escaneador Wi-Fi em Material 3 Expressive, com detalhes de conexão, rádio, segurança e canal",
+        "en": "Material 3 Expressive Wi-Fi scanner with connection, radio, security and channel details",
+        "ru": "Wi-Fi-сканер Material 3 Expressive с деталями подключения, радио, безопасности и канала"
+      },
+      "file": "plugins/wifi_scanner_md3e.dolphyplugin",
+      "download_url": "",
+      "post_url": "",
+      "sha256": "554b18ef90bd134f328c422f3372d9f20e6c0341e3788509c1904c9e38a52af4",
+      "size_bytes": 7800,
+      "updated_at": "2026-12-19"
+    }
+  ]
+}
